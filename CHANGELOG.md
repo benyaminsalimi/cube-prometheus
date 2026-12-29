@@ -6,6 +6,10 @@ independent minor or patch releases — a fix that must ship between Cube releas
 needs a Cube version to track, so patch releases use the Cube version plus a build
 metadata suffix at most.
 
+## [1.8.49] — 2026-12-29
+
+- Tracks Cube v1.8.49.
+
 ## [1.8.48] — 2026-12-27
 
 - Tracks Cube v1.8.48.
